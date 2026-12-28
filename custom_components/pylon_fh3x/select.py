@@ -17,6 +17,7 @@ EMS_MODE_OPTIONS = {
     "3": "Feed in priority mode",
     "4": "User mode",
     "5": "PN-Customer mode",
+    "262": "Dynamic",
 }
 
 # Reverse mapping used when writing a selected mode.
