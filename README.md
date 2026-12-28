@@ -8,6 +8,12 @@ A fully native, UI-configurable Home Assistant custom integration for the **Pylo
 
 Say goodbye to complex, manual Modbus YAML configurations! This integration connects directly to your inverter over Modbus TCP, utilizing smart chunk-reading to poll dozens of registers efficiently without overloading the inverter's WiFi dongle.
 
+> [!NOTE]
+> **For new installations**
+> I recommend starting with [Pylontech Research's Force H3X integration for Home Assistant](https://github.com/Pylontech-Research/HA-pylontech-force-H3X). This community integration is still available, but I don't expect to update it regularly.
+>
+> If you switch, disable this integration before connecting the other one to the same inverter over Modbus TCP.
+
 ---
 
 ## ✨ Features
