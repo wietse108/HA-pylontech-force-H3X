@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit Pylontech Force H3X verbinden",
+        "description": "Gib die Modbus-TCP-Verbindungsdaten deines Wechselrichters ein.",
+        "data": {
+          "host": "Host (IP-Adresse)",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Wechselrichter fehlgeschlagen.",
+      "unknown": "Ein unerwarteter Fehler ist aufgetreten"
+    },
+    "abort": {
+      "already_configured": "Das Gerät ist bereits eingerichtet"
+    }
+  }
+}
